@@ -1,20 +1,20 @@
 {
   "appName": "NetMap BPSI",
   "packageName": "id.bpsi.netmap",
-  "versionName": "0.1.10",
-  "versionCode": 11,
+  "versionName": "0.1.11",
+  "versionCode": 12,
   "releaseDate": "2026-12-26",
   "mandatory": false,
   "minSupportedVersionCode": 1,
   "changelog": [
-    "Peta Topologi kini fit hanya dari perangkat lolos saringan; filter Inti mengisi canvas, label utuh tanpa terpotong, perangkat tanpa induk berlabel Belum terhubung.",
-    "Istilah switch core dihilangkan dari UI; tab menjadi Topologi, Denah, Inventaris.",
-    "Denah satu ruangan mengisi canvas, pin anti-tumpuk, background tetap, geser/pinch tidak menggeser halaman, anti-ghosting saat scroll dan zoom.",
-    "Zoom pil - Pas + di dalam canvas Topologi dan Denah.",
-    "Login background hitam pekat di semua tema; tulisan BPSI kuning menyala kontras, tombol Buka teal.",
-    "Install menimpa v0.1.9 tanpa uninstall agar PIN dan data tetap aman."
+    "Tema Hitam BPSI: background dalam aplikasi hitam pekat seperti login, kotak abu gelap solid kontras, aksen kuning BPSI.",
+    "Anti-ghosting akar: permukaan opak 100% tanpa alpha/gradasi/bayangan, tanpa animasi halaman, Peta dan Denah halaman tetap dengan canvas di luar scroll.",
+    "Canvas Topologi/Denah clip tegas, fit sebelum frame pertama, satu update transform per frame, pan/pinch tidak menggeser halaman.",
+    "Lonceng kuning BPSI utuh di tengah tombol, badge merah di dalam tombol maks 9+.",
+    "Tombol Kembali kuning di semua menu kecuali Beranda, pulang ke menu sebelumnya; Periksa bisa kembali kapan saja, centang langsung tersimpan.",
+    "Install menimpa v0.1.10 tanpa uninstall agar PIN dan data tetap aman."
   ],
   "sizeBytes": 279886,
-  "sha256": "feb53e9b9588b507e1b39cef6b135c4dc350ce5494f5c36088c12f200d5f3bf7",
-  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.10/NetMap-BPSI-v0.1.10.apk"
+  "sha256": "bbb3aee76222e83a10925dd93bf0e392d688bb9ab90923c5ff7734a0764153b7",
+  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.11/NetMap-BPSI-v0.1.11.apk"
 }
