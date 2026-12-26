@@ -1,18 +1,19 @@
 {
   "appName": "NetMap BPSI",
   "packageName": "id.bpsi.netmap",
-  "versionName": "0.1.18",
-  "versionCode": 19,
+  "versionName": "0.1.20",
+  "versionCode": 21,
   "releaseDate": "2026-12-26",
   "mandatory": false,
   "minSupportedVersionCode": 1,
   "changelog": [
-    "Layar PIN dan Tentang Aplikasi kini menampilkan emblem resmi Universitas Muhammadiyah Gresik dengan kredit Tim Biro Pengembangan Sistem Informasi.",
-    "Buka aplikasi pertama kali tanpa keyboard; klik kolom PIN baru keyboard angka muncul.",
-    "v0.1.17 yang sudah work tanpa ghosting dipertahankan.",
+    "Scan QR Code otomatis dan Tentang Aplikasi satu frame dengan emblem UMG.",
+    "Penanda Terakhir diperbarui dan badge Baru diperbarui pada data perangkat.",
+    "Notifikasi lonceng Data perangkat diperbarui membuka Perubahan Terakhir.",
+    "Rekap & Laporan menampilkan data terakhir diperbarui, laporan dibuat, dan perubahan terakhir.",
     "Install menimpa versi sebelumnya tanpa uninstall agar PIN dan data tetap aman."
   ],
-  "sizeBytes": 316822,
-  "sha256": "6ab576365eaff2d6c0282c538914cd2a904608f3cda4e61ebe022e7c53756702",
-  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.18/NetMap-BPSI-v0.1.18.apk"
+  "sizeBytes": 599516,
+  "sha256": "a436f0e5583b46fd86edb60af8f0557050590917fd57ba6743a24028f02b5909",
+  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.20/NetMap-BPSI-v0.1.20.apk"
 }
