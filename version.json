@@ -1,0 +1,19 @@
+{
+  "appName": "NetMap BPSI",
+  "packageName": "id.bpsi.netmap",
+  "versionName": "0.1.8",
+  "versionCode": 9,
+  "releaseDate": "2026-12-26",
+  "mandatory": false,
+  "minSupportedVersionCode": 1,
+  "changelog": [
+    "Spacing judul Tambahan/Pratinjau dan komponen sejenis dirapikan.",
+    "Denah mengisi canvas, background tetap, pin/label tidak bertumpuk, pintu jelas.",
+    "Switch Core dihilangkan; contoh menjadi SW-SERVER-01 dan SW-SERVER-K2-01.",
+    "Header dan chevron dropdown anti-terpotong di semua menu.",
+    "Setting update default mry27-debug/netmap-bpsi-releases kanal Stabil."
+  ],
+  "sizeBytes": 279886,
+  "sha256": "e680f5fcdb4adc67ac412f2935ddf3ec17b3379e4d17e307d2e52517dd75a7ea",
+  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.8/NetMap-BPSI-v0.1.8.apk"
+}
