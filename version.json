@@ -1,19 +1,20 @@
 {
   "appName": "NetMap BPSI",
   "packageName": "id.bpsi.netmap",
-  "versionName": "0.1.9",
-  "versionCode": 10,
+  "versionName": "0.1.10",
+  "versionCode": 11,
   "releaseDate": "2026-12-26",
   "mandatory": false,
   "minSupportedVersionCode": 1,
   "changelog": [
-    "Badge notifikasi di dalam tombol lonceng 44x44, cap 9+, tidak terpotong.",
-    "Titik status Topologi/Denah dan handle denah anti-terpotong.",
-    "Target sentuh kunci >=44dp dan teks panjang membungkus.",
-    "Istilah diluruskan menjadi cadangan offline.",
-    "Install menimpa v0.1.8 tanpa uninstall agar PIN dan data tetap aman."
+    "Peta Topologi kini fit hanya dari perangkat lolos saringan; filter Inti mengisi canvas, label utuh tanpa terpotong, perangkat tanpa induk berlabel Belum terhubung.",
+    "Istilah switch core dihilangkan dari UI; tab menjadi Topologi, Denah, Inventaris.",
+    "Denah satu ruangan mengisi canvas, pin anti-tumpuk, background tetap, geser/pinch tidak menggeser halaman, anti-ghosting saat scroll dan zoom.",
+    "Zoom pil - Pas + di dalam canvas Topologi dan Denah.",
+    "Login background hitam pekat di semua tema; tulisan BPSI kuning menyala kontras, tombol Buka teal.",
+    "Install menimpa v0.1.9 tanpa uninstall agar PIN dan data tetap aman."
   ],
   "sizeBytes": 279886,
-  "sha256": "75d23e2077c584e795e392822338a40f87095dee6e7cf0660fea59b9628d95d1",
-  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.9/NetMap-BPSI-v0.1.9.apk"
+  "sha256": "feb53e9b9588b507e1b39cef6b135c4dc350ce5494f5c36088c12f200d5f3bf7",
+  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.10/NetMap-BPSI-v0.1.10.apk"
 }
