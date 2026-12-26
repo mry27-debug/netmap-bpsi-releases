@@ -1,1 +1,19 @@
-{"apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.14/NetMap-BPSI-v0.1.14.apk", "appName": "NetMap BPSI", "changelog": ["Anti-ghosting: scroll semua menu satu permukaan opak, tidak dobel/tembus header.", "Pengaturan minimalis dropdown per grup dan Tentang Aplikasi persis mockup.", "Port Switch default Switch pertama: Gigabit hijau 1G, 100 Mbps orange.", "Detail Peta rapi dua baris, Denah proporsional pin besar, pill status horizontal.", "Install menimpa v0.1.13 tanpa uninstall agar PIN dan data tetap aman."], "mandatory": false, "minSupportedVersionCode": 1, "packageName": "id.bpsi.netmap", "releaseDate": "2026-12-26", "sha256": "d1b7771557861e14f9574ff3d24fc8e1d3369d1e37398fcb7b319e92aea59ff1", "sizeBytes": 279886, "versionCode": 15, "versionName": "0.1.14"}
+{
+  "appName": "NetMap BPSI",
+  "packageName": "id.bpsi.netmap",
+  "versionName": "0.1.15",
+  "versionCode": 16,
+  "releaseDate": "2026-12-26",
+  "mandatory": false,
+  "minSupportedVersionCode": 1,
+  "changelog": [
+    "Periksa Update diperbaiki: selalu ambil data segar anti-cache dan membandingkan rilis terbaru, lengkap dengan waktu pemeriksaan terakhir.",
+    "Pembaruan kini masuk notifikasi lonceng: badge bertambah, ketuk item Pembaruan tersedia untuk langsung membuka Update.",
+    "Cek pembaruan otomatis ringan saat masuk aplikasi dan membuka Pengaturan.",
+    "Desain Revisi 18 dipertahankan: anti-ghosting, Tentang persis mockup, Pengaturan dropdown minimalis.",
+    "Install menimpa v0.1.14/v0.1.13 tanpa uninstall agar PIN dan data tetap aman."
+  ],
+  "sizeBytes": 279886,
+  "sha256": "0a4136ab1f78423c10843cdf8487a0ca3c7c09efe0a6aa15f1eaf7582af81546",
+  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.15/NetMap-BPSI-v0.1.15.apk"
+}
