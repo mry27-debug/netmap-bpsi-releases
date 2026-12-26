@@ -1,19 +1,18 @@
 {
   "appName": "NetMap BPSI",
   "packageName": "id.bpsi.netmap",
-  "versionName": "0.1.17",
-  "versionCode": 18,
+  "versionName": "0.1.18",
+  "versionCode": 19,
   "releaseDate": "2026-12-26",
   "mandatory": false,
   "minSupportedVersionCode": 1,
   "changelog": [
-    "Port Switch rapi: subtitle dropdown utuh, chip ringkasan tidak terpotong.",
-    "Lacak Jalur: pill Sehat/Gigabit/100 Mbps lebih kecil, teks lokasi utuh.",
-    "Peta Topologi anti-ghosting: detail node diganti di tempat, canvas hardware.",
-    "Dropdown scroll, Tentang, Pengaturan, update anti-cache dan lonceng dipertahankan.",
+    "Layar PIN dan Tentang Aplikasi kini menampilkan emblem resmi Universitas Muhammadiyah Gresik dengan kredit Tim Biro Pengembangan Sistem Informasi.",
+    "Buka aplikasi pertama kali tanpa keyboard; klik kolom PIN baru keyboard angka muncul.",
+    "v0.1.17 yang sudah work tanpa ghosting dipertahankan.",
     "Install menimpa versi sebelumnya tanpa uninstall agar PIN dan data tetap aman."
   ],
-  "sizeBytes": 283982,
-  "sha256": "27fd4b869aa6e3b869fbcf1fd79d1e43b684be9707ef08482c2668f9c78c57c2",
-  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.17/NetMap-BPSI-v0.1.17.apk"
+  "sizeBytes": 316822,
+  "sha256": "6ab576365eaff2d6c0282c538914cd2a904608f3cda4e61ebe022e7c53756702",
+  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.18/NetMap-BPSI-v0.1.18.apk"
 }
