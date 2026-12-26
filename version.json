@@ -1,19 +1,19 @@
 {
   "appName": "NetMap BPSI",
   "packageName": "id.bpsi.netmap",
-  "versionName": "0.1.16",
-  "versionCode": 17,
+  "versionName": "0.1.17",
+  "versionCode": 18,
   "releaseDate": "2026-12-26",
   "mandatory": false,
   "minSupportedVersionCode": 1,
   "changelog": [
-    "Lacak Jalur kini dari Internet ke perangkat tujuan, pill status/kecepatan kecil rapi.",
-    "Dropdown Lacak Jalur dan Port Switch bisa di-scroll di dalam panelnya.",
-    "Anti-ghosting arsitektur baru: hardware rendering tanpa software layer.",
-    "Update anti-cache dan notifikasi lonceng dipertahankan.",
+    "Port Switch rapi: subtitle dropdown utuh, chip ringkasan tidak terpotong.",
+    "Lacak Jalur: pill Sehat/Gigabit/100 Mbps lebih kecil, teks lokasi utuh.",
+    "Peta Topologi anti-ghosting: detail node diganti di tempat, canvas hardware.",
+    "Dropdown scroll, Tentang, Pengaturan, update anti-cache dan lonceng dipertahankan.",
     "Install menimpa versi sebelumnya tanpa uninstall agar PIN dan data tetap aman."
   ],
   "sizeBytes": 283982,
-  "sha256": "65de98b5b92c6862e66771ec1f509edf04f1233eec6adeb11c6dbdc7fe17565b",
-  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.16/NetMap-BPSI-v0.1.16.apk"
+  "sha256": "27fd4b869aa6e3b869fbcf1fd79d1e43b684be9707ef08482c2668f9c78c57c2",
+  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.17/NetMap-BPSI-v0.1.17.apk"
 }
