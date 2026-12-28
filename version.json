@@ -1,19 +1,19 @@
 {
   "appName": "NetMap BPSI",
   "packageName": "id.bpsi.netmap",
-  "versionName": "0.1.20",
-  "versionCode": 21,
-  "releaseDate": "2026-12-26",
+  "versionName": "0.1.21",
+  "versionCode": 22,
+  "releaseDate": "2026-12-28",
   "mandatory": false,
   "minSupportedVersionCode": 1,
   "changelog": [
-    "Scan QR Code otomatis dan Tentang Aplikasi satu frame dengan emblem UMG.",
-    "Penanda Terakhir diperbarui dan badge Baru diperbarui pada data perangkat.",
-    "Notifikasi lonceng Data perangkat diperbarui membuka Perubahan Terakhir.",
-    "Rekap & Laporan menampilkan data terakhir diperbarui, laporan dibuat, dan perubahan terakhir.",
+    "Nama perangkat boleh sama; ID DEV-#### dan label #urutan ruangan membedakan perangkat.",
+    "Nama sama lokasi beda tetap bisa disimpan; nama dan lokasi sama diberi info pembeda.",
+    "Simpan hanya diblokir bila QR Code, IP, MAC, atau switch dan port yang sama.",
+    "Cari, peta, denah, inventaris, detail, dan laporan menampilkan nama, lokasi, ID, dan QR.",
     "Install menimpa versi sebelumnya tanpa uninstall agar PIN dan data tetap aman."
   ],
-  "sizeBytes": 599516,
-  "sha256": "a436f0e5583b46fd86edb60af8f0557050590917fd57ba6743a24028f02b5909",
-  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.20/NetMap-BPSI-v0.1.20.apk"
+  "sizeBytes": 603612,
+  "sha256": "459b409fce351fe0ecca4ccc612c3552e4dcee95aa74025c3835d900bfec7f1e",
+  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.21/NetMap-BPSI-v0.1.21.apk"
 }
