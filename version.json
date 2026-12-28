@@ -1,19 +1,20 @@
 {
   "appName": "NetMap BPSI",
   "packageName": "id.bpsi.netmap",
-  "versionName": "0.1.24",
-  "versionCode": 25,
+  "versionName": "0.1.25",
+  "versionCode": 26,
   "releaseDate": "2026-12-28",
   "mandatory": false,
   "minSupportedVersionCode": 1,
   "changelog": [
-    "Dropdown perangkat induk dan tujuan koneksi kini hanya menampilkan perangkat sekampus.",
-    "Perangkat bisa punya lebih dari satu koneksi/port (multi-port/LAG) dengan port lokal, port tujuan, kecepatan, dan label.",
-    "Detail menampilkan semua koneksi: terhubung ke mana dan port berapa.",
-    "Topologi, Lacak Jalur, Port Switch/Router/Core, laporan, CSV, dan cetak menampilkan semua koneksi.",
+    "Cetak/Ekspor Topologi kini punya pilihan Server: hanya rantai perangkat yang terhubung ke server terpilih yang ditampilkan.",
+    "Lampiran Rekap & Laporan juga punya pilihan Server untuk gambar topologi.",
+    "Batal dari form tidak lagi black screen; panel keputusan tampil di atas form yang tetap terlihat.",
+    "Tulisan Port Switch & Router di Alat lapangan tampil utuh tidak terpotong.",
+    "Kartu Tersimpan offline di Beranda dihapus; cadangan tetap di Pengaturan.",
     "Install menimpa versi sebelumnya tanpa uninstall agar PIN dan data tetap aman."
   ],
-  "sizeBytes": 628188,
-  "sha256": "9bb75c658a9e7c683862d4c7da00bcc39b12ff7eecadd8010700293966bf3530",
-  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.24/NetMap-BPSI-v0.1.24.apk"
+  "sizeBytes": 632284,
+  "sha256": "7970026e9ccdb90d9daafa062d4374635bd718ada7bddce69d75efa35db054c2",
+  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.25/NetMap-BPSI-v0.1.25.apk"
 }
