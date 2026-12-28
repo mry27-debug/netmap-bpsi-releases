@@ -1,19 +1,19 @@
 {
   "appName": "NetMap BPSI",
   "packageName": "id.bpsi.netmap",
-  "versionName": "0.1.23",
-  "versionCode": 24,
+  "versionName": "0.1.24",
+  "versionCode": 25,
   "releaseDate": "2026-12-28",
   "mandatory": false,
   "minSupportedVersionCode": 1,
   "changelog": [
-    "Router/Mikrotik kini punya pilihan jumlah port 5/8/10/16/24 atau isi sendiri; grid Port Router menyesuaikan.",
-    "Jenis perangkat baru OTB Fiber Optic untuk Kampus 1 dan Kampus 2 dengan jumlah core dan core terpakai.",
-    "Halaman Core OTB menampilkan grid core terpakai dan kosong.",
-    "OTB tampil di peta, denah, inventaris, cari, laporan, CSV, dan cetak mapping.",
+    "Dropdown perangkat induk dan tujuan koneksi kini hanya menampilkan perangkat sekampus.",
+    "Perangkat bisa punya lebih dari satu koneksi/port (multi-port/LAG) dengan port lokal, port tujuan, kecepatan, dan label.",
+    "Detail menampilkan semua koneksi: terhubung ke mana dan port berapa.",
+    "Topologi, Lacak Jalur, Port Switch/Router/Core, laporan, CSV, dan cetak menampilkan semua koneksi.",
     "Install menimpa versi sebelumnya tanpa uninstall agar PIN dan data tetap aman."
   ],
-  "sizeBytes": 619996,
-  "sha256": "2353b5b43696153b0d6a07cbd9f42234e2c89e9042a811b83f50ab8d928caaf4",
-  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.23/NetMap-BPSI-v0.1.23.apk"
+  "sizeBytes": 628188,
+  "sha256": "9bb75c658a9e7c683862d4c7da00bcc39b12ff7eecadd8010700293966bf3530",
+  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.24/NetMap-BPSI-v0.1.24.apk"
 }
