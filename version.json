@@ -1,19 +1,19 @@
 {
   "appName": "NetMap BPSI",
   "packageName": "id.bpsi.netmap",
-  "versionName": "0.1.21",
-  "versionCode": 22,
+  "versionName": "0.1.22",
+  "versionCode": 23,
   "releaseDate": "2026-12-28",
   "mandatory": false,
   "minSupportedVersionCode": 1,
   "changelog": [
-    "Nama perangkat boleh sama; ID DEV-#### dan label #urutan ruangan membedakan perangkat.",
-    "Nama sama lokasi beda tetap bisa disimpan; nama dan lokasi sama diberi info pembeda.",
-    "Simpan hanya diblokir bila QR Code, IP, MAC, atau switch dan port yang sama.",
-    "Cari, peta, denah, inventaris, detail, dan laporan menampilkan nama, lokasi, ID, dan QR.",
+    "Jumlah port switch bisa diatur 8/16/24/48 atau isi sendiri; grid Port Switch menyesuaikan.",
+    "Mengurangi jumlah port yang memotong port terpakai/rusak diberi peringatan dan simpan diblokir.",
+    "Gambar Topologi dan Denah bisa dicetak/diekspor PDF A4 landscape dan PNG resolusi tinggi.",
+    "Lampiran gambar mapping ikut PDF Rekap & Laporan.",
     "Install menimpa versi sebelumnya tanpa uninstall agar PIN dan data tetap aman."
   ],
-  "sizeBytes": 603612,
-  "sha256": "459b409fce351fe0ecca4ccc612c3552e4dcee95aa74025c3835d900bfec7f1e",
-  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.21/NetMap-BPSI-v0.1.21.apk"
+  "sizeBytes": 611804,
+  "sha256": "88c0225a6a392f6e142463093dfcea550be25fc41405507dbd0998ca4ba6ad06",
+  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.22/NetMap-BPSI-v0.1.22.apk"
 }
