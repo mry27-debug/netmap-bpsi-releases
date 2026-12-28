@@ -1,20 +1,20 @@
 {
   "appName": "NetMap BPSI",
   "packageName": "id.bpsi.netmap",
-  "versionName": "0.1.25",
-  "versionCode": 26,
+  "versionName": "0.1.26",
+  "versionCode": 27,
   "releaseDate": "2026-12-28",
   "mandatory": false,
   "minSupportedVersionCode": 1,
   "changelog": [
-    "Cetak/Ekspor Topologi kini punya pilihan Server: hanya rantai perangkat yang terhubung ke server terpilih yang ditampilkan.",
-    "Lampiran Rekap & Laporan juga punya pilihan Server untuk gambar topologi.",
-    "Batal dari form tidak lagi black screen; panel keputusan tampil di atas form yang tetap terlihat.",
-    "Tulisan Port Switch & Router di Alat lapangan tampil utuh tidak terpotong.",
-    "Kartu Tersimpan offline di Beranda dihapus; cadangan tetap di Pengaturan.",
+    "Import Data Excel/CSV: isi banyak perangkat sekaligus dari template Excel/CSV, 3 langkah Berkas, Pemetaan Kolom, Pratinjau & Import.",
+    "Template Excel dan CSV bisa diunduh dari aplikasi, lengkap contoh isian dan petunjuk.",
+    "Pratinjau menandai baris valid, peringatan, error, dan duplikat sebelum import diterapkan.",
+    "Pilihan mode Tambah + Perbarui, Tambah Saja, atau Lewati yang Sudah Ada, plus lewati baris error.",
+    "Cadangan otomatis sebelum import dan import terakhir bisa diurungkan.",
     "Install menimpa versi sebelumnya tanpa uninstall agar PIN dan data tetap aman."
   ],
-  "sizeBytes": 632284,
-  "sha256": "7970026e9ccdb90d9daafa062d4374635bd718ada7bddce69d75efa35db054c2",
-  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.25/NetMap-BPSI-v0.1.25.apk"
+  "sizeBytes": 652764,
+  "sha256": "cb88c5289d63666eb1fdba1133c090846ae23599d76ef5201734ad8bdcd49d5f",
+  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.26/NetMap-BPSI-v0.1.26.apk"
 }
