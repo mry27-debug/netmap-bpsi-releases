@@ -1,20 +1,19 @@
 {
   "appName": "NetMap BPSI",
   "packageName": "id.bpsi.netmap",
-  "versionName": "0.1.26",
-  "versionCode": 27,
-  "releaseDate": "2026-12-28",
+  "versionName": "0.1.27",
+  "versionCode": 28,
+  "releaseDate": "2026-12-29",
   "mandatory": false,
   "minSupportedVersionCode": 1,
   "changelog": [
-    "Import Data Excel/CSV: isi banyak perangkat sekaligus dari template Excel/CSV, 3 langkah Berkas, Pemetaan Kolom, Pratinjau & Import.",
-    "Template Excel dan CSV bisa diunduh dari aplikasi, lengkap contoh isian dan petunjuk.",
-    "Pratinjau menandai baris valid, peringatan, error, dan duplikat sebelum import diterapkan.",
-    "Pilihan mode Tambah + Perbarui, Tambah Saja, atau Lewati yang Sudah Ada, plus lewati baris error.",
-    "Cadangan otomatis sebelum import dan import terakhir bisa diurungkan.",
+    "PDF Topologi data padat dirapikan: maks 12 node per halaman, dipecah per gedung lalu per switch, label anti-tabrak.",
+    "Rantai Server pilihan ikut aturan maks 12 node bila lebih dari 12 node.",
+    "Tabel laporan PDF: lebar kolom proporsional pas A4, semua kolom utuh tidak terpotong, baris kompak, header diulang tiap halaman lanjutan.",
+    "Import Data Excel/CSV Revisi 34 dipertahankan.",
     "Install menimpa versi sebelumnya tanpa uninstall agar PIN dan data tetap aman."
   ],
   "sizeBytes": 652764,
-  "sha256": "cb88c5289d63666eb1fdba1133c090846ae23599d76ef5201734ad8bdcd49d5f",
-  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.26/NetMap-BPSI-v0.1.26.apk"
+  "sha256": "51885ded96192083a15877875e2b80890645783fff0dfc776a93eb1f46d614a4",
+  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.27/NetMap-BPSI-v0.1.27.apk"
 }
