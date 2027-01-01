@@ -1,19 +1,14 @@
 {
-  "appName": "NetMap BPSI",
-  "packageName": "id.bpsi.netmap",
-  "versionName": "0.1.27",
-  "versionCode": 28,
-  "releaseDate": "2026-12-29",
+  "versionName": "0.1.28",
+  "versionCode": 29,
+  "sizeBytes": 660956,
+  "sha256": "45d11fa5aae387c1973b36cd52179a1221e07fe1523f56b38e9ea231b6e16ca7",
+  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.28/NetMap-BPSI-v0.1.28.apk",
+  "releaseDate": "2027-01-02",
   "mandatory": false,
-  "minSupportedVersionCode": 1,
   "changelog": [
-    "PDF Topologi data padat dirapikan: maks 12 node per halaman, dipecah per gedung lalu per switch, label anti-tabrak.",
-    "Rantai Server pilihan ikut aturan maks 12 node bila lebih dari 12 node.",
-    "Tabel laporan PDF: lebar kolom proporsional pas A4, semua kolom utuh tidak terpotong, baris kompak, header diulang tiap halaman lanjutan.",
-    "Import Data Excel/CSV Revisi 34 dipertahankan.",
-    "Install menimpa versi sebelumnya tanpa uninstall agar PIN dan data tetap aman."
-  ],
-  "sizeBytes": 652764,
-  "sha256": "51885ded96192083a15877875e2b80890645783fff0dfc776a93eb1f46d614a4",
-  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.27/NetMap-BPSI-v0.1.27.apk"
+    "Menu Tiket Masuk: tiket Lapor WiFi dari BPSI Connect lewat Firebase trial data dummy",
+    "Daftar dan detail tiket, ubah status Diterima, Sedang ditangani, Selesai, catatan internal teknisi",
+    "Data mapping dan PIN tetap utuh, install menimpa versi sebelumnya"
+  ]
 }
