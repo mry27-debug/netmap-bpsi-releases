@@ -1,14 +1,18 @@
 {
-  "versionName": "0.1.28",
-  "versionCode": 29,
-  "sizeBytes": 660956,
-  "sha256": "45d11fa5aae387c1973b36cd52179a1221e07fe1523f56b38e9ea231b6e16ca7",
-  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.28/NetMap-BPSI-v0.1.28.apk",
+  "appName": "NetMap BPSI",
+  "packageName": "id.bpsi.netmap",
+  "versionName": "0.1.29",
+  "versionCode": 30,
   "releaseDate": "2027-01-02",
   "mandatory": false,
+  "minSupportedVersionCode": 1,
   "changelog": [
-    "Menu Tiket Masuk: tiket Lapor WiFi dari BPSI Connect lewat Firebase trial data dummy",
-    "Daftar dan detail tiket, ubah status Diterima, Sedang ditangani, Selesai, catatan internal teknisi",
-    "Data mapping dan PIN tetap utuh, install menimpa versi sebelumnya"
-  ]
+    "Revisi 36: menu bawah 5 — Beranda, Peta, Tambah tepat di tengah, Periksa, Tiket dengan badge tiket baru.",
+    "Cari pindah dari menu bawah menjadi ikon kaca pembesar di header.",
+    "Fitur Tiket Masuk Firebase BPSI Connect v0.1.28 dipertahankan persis.",
+    "Install menimpa versi sebelumnya tanpa uninstall agar PIN dan data tetap aman."
+  ],
+  "sizeBytes": 665052,
+  "sha256": "1f0c4b55d50944b3825fce0a1ecb48f4e5b1b8c788635564f721ee73b172729e",
+  "apkUrl": "https://github.com/mry27-debug/netmap-bpsi-releases/releases/download/v0.1.29/NetMap-BPSI-v0.1.29.apk"
 }
